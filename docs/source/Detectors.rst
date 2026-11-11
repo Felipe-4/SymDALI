@@ -45,8 +45,9 @@ The noise properties are represented by an
    data = Import["AplusDesign.txt", "Data"]; (*you need the file AplusDesign.txt in your path to run this line*)
    ASDL1 = Interpolation[data];
 
-Functions in ``SymDALI`` require detectors to be specified by quantities such as
- ``PosL1``, ``DL1``, and ``ASDL1``. These quantities can be defined for any detector. 
+
+Functions in ``SymDALI`` require detectors to be specified by quantities such as ``PosL1``, 
+``DL1``, and ``ASDL1``. These quantities can be defined for any detector. 
 
 Buit-in detectors
 -----------------
@@ -81,7 +82,7 @@ Returns the Cartesian coordinates ``{x, y, z}`` of a point.
 
 **Parameters**:
 
-    ``h`` :Height of the vertex above the reference ellipsoid, in meters. A value of zero can be used for simplicity.
+    ``h`` :Height of the vertex above the reference ellipsoid in meters. A value of zero can be used for simplicity.
 
     ``lat``: Vertex latitude in radians.
 

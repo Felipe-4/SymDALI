@@ -3,7 +3,7 @@
 Fiducial point
 ==============
 
-In ``SymDALI`` in order to calculate the SNR of a network, the Fisher matrix or 
+In order to calculate the SNR of a network, the Fisher matrix or 
 higher order ``DALI`` tensors an injection value for the source is required. Here we
 described the convention adopted by the functions ``SNR`` and ``DALITensors``.
 

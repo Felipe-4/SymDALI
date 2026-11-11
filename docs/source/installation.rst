@@ -1,14 +1,14 @@
 Installation
 ============
 
-The Wolfram Language part of the framework can be installed using ``PacletInstall`` in a 
+The Wolfram Language paclet can be installed using ``PacletInstall`` in a 
 Wolfram Language session:
 
 .. code-block:: mathematica
 
    PacletInstall["FelipeBarbosa/SymDALI"]
 
-The Python part of the framework can be installed using ``pip``:
+The Python module can be installed using ``pip``:
 
 .. code-block:: bash
 

@@ -1,4 +1,4 @@
-import Symmetric as symdali #Change this latter
+import symdali 
 import numpy as np
 import emcee
 import getdist

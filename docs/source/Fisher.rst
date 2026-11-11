@@ -118,7 +118,7 @@ The default settings are shown below:
 
    FM = DALITensors[
        "IMRPhenomD", fp, {H1, L1}, 1,
-       "fmin" -> 20, "fmax" -> 1024, "res" -> 1000,
+       "fmin" -> 10, "fmax" -> 1024, "res" -> 1000,
        "AllFisherMatrices" -> False
    ];
 
@@ -129,7 +129,7 @@ list of the previous output form:
 
    FM = DALITensors[
        "IMRPhenomD", fp, {H1, L1}, 1,
-       "fmin" -> 20, "fmax" -> 1024, "res" -> 1000,
+       "fmin" -> 10, "fmax" -> 1024, "res" -> 1000,
        "AllFisherMatrices" -> True
    ];
    Dimensions[FM]

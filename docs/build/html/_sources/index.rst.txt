@@ -8,7 +8,7 @@ Introduction
 ``SymDALI`` is a hybrid framework, using Wolfram Language and Python, to perform approximations of the 
 gravitational wave (GW) likelihood through the Fisher matrix and its higher order extension: Derivative 
 Approximation for LIkelihoods (``DALI``) [1]_, [2]_. It can calculate the Fisher matrix and ``DALI`` tensors for any
-terrestrial network of GW detectors. However, there is built-in support for the LIGO-Virgo-KAGRA (LVK) 
+terrestrial network of GW detectors. It has built-in support for the LIGO-Virgo-KAGRA (LVK) 
 network, Einstein Telescope (ET) and Cosmic Explorer (CE) detectors. 
 
 Wolfram Language
@@ -16,17 +16,16 @@ Wolfram Language
 Most of the framework is implemented in Wolfram Language. Its functionalities involve the calculation
 of the signal-to-noise ratio (SNR) of arbitrary networks; the plus and cross polarizations 
 of the GW signal; pattern functions; the Fisher matrix and the higher order ``DALI`` tensors for arbitrary
-networks. The waveform derivatives are calculated with Wolfram Language's symbolic 
-differentiation, providing accurate numerical results, and compiled to the Wolfram Virtual Machine (WVM), 
-for fast evaluation. The calculation of the Fisher matrix for the ``IMRPhenomHM`` waveform model takes less than a second on a Macbook Air M1.
+networks. Waveform derivatives are calculated with Wolfram Language's symbolic 
+differentiation. 
 
 Python
 ------
 The Python part of the framework contains sampling utilities to perform parameter estimation with the Fisher
 matrix and ``DALI`` tensors. The sampling stage is always necessary when working 
 with higher order ``DALI`` tensors. Although the Fisher formalism allows for parameter estimation with matrix inversion,
-it has been shown that sampling the Fisher likelihood with exact priors produces better results 
-[3]_, [4]_, [5]_, [6]_, and therefore it is recommended.
+it has been shown that sampling the Fisher likelihood with exact priors produces better results, see 
+[3]_, [4]_, [5]_, and [6]_; therefore it is recommended.
 
 
 .. toctree::

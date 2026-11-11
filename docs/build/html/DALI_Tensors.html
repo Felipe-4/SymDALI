@@ -147,7 +147,7 @@ at the same fiducial point and detector network of Figure 5 in <a class="referen
 <p>We note that the structure of the output is a depth-2 list of vectors:</p>
 <div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">Table</span><span class="p">[</span>
 <span class="w">     </span><span class="n">tensors</span><span class="p">[[</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">j</span><span class="p">]]</span><span class="w"> </span><span class="o">//</span><span class="w"> </span><span class="n">Length</span><span class="p">,</span>
-<span class="w">     </span><span class="p">{</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">},</span>
+<span class="w">     </span><span class="p">{</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">},</span>
 <span class="w">     </span><span class="p">{</span><span class="n">j</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">}</span>
 <span class="w"> </span><span class="p">]</span>
 <span class="w"> </span><span class="p">{{</span><span class="mi">121</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">726</span><span class="p">,</span><span class="w"> </span><span class="mi">4356</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="mi">3146</span><span class="p">,</span><span class="w"> </span><span class="mi">18876</span><span class="p">,</span><span class="w"> </span><span class="mi">81796</span><span class="p">}}</span>
@@ -181,7 +181,7 @@ the function <code class="docutils literal notranslate"><span class="pre">Taylor
 <p>Now, we observe that this quantity carries only the independent elements of all tensors:</p>
 <div class="highlight-mathematica notranslate"><div class="highlight"><pre><span></span><span class="n">Table</span><span class="p">[</span>
 <span class="w">     </span><span class="n">taylor</span><span class="p">[[</span><span class="n">i</span><span class="p">]]</span><span class="w"> </span><span class="o">//</span><span class="w"> </span><span class="n">Length</span><span class="p">,</span>
-<span class="w">     </span><span class="p">{</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">}</span>
+<span class="w">     </span><span class="p">{</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">}</span>
 <span class="w"> </span><span class="p">]</span>
 <span class="w"> </span><span class="p">{</span><span class="mi">66</span><span class="p">,</span><span class="w"> </span><span class="mi">286</span><span class="p">,</span><span class="w"> </span><span class="mi">1001</span><span class="p">,</span><span class="w"> </span><span class="mi">3003</span><span class="p">,</span><span class="w"> </span><span class="mi">8008</span><span class="p">}</span>
 </pre></div>
@@ -189,9 +189,10 @@ the function <code class="docutils literal notranslate"><span class="pre">Taylor
 <p>In fact, the output <code class="docutils literal notranslate"><span class="pre">taylor</span></code> defined above is a representation of the following structure:</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}\Big\{&amp; \\
-     &amp;\quad -\frac{1}{2} \{ \langle h_{i} | h_j  \rangle  \}, \\
-     &amp;\quad - \left(\frac{1}{2 \, 2!^2} \langle h_{ij} | h_{kl} \rangle  + \frac{1}{3! 1!} \langle h_{ijk} | h_l \rangle \right) \\
-     &amp;\quad -  \frac{1}{3! 2!} \langle h_{ijk} | h_{lm} \rangle  \\
+     &amp;\quad -\frac{1}{2}  \langle h_{i} | h_j  \rangle, \\
+     &amp;-\frac{1}{2! 1!} \langle h_{ij} | h_k \rangle, \\
+     &amp;\quad - \left(\frac{1}{2 \, 2!^2} \langle h_{ij} | h_{kl} \rangle  + \frac{1}{3! 1!} \langle h_{ijk} | h_l \rangle \right), \\
+     &amp;\quad -  \frac{1}{3! 2!} \langle h_{ijk} | h_{lm} \rangle,  \\
      &amp;\quad - \frac{1}{2 \, 3!^2} \langle h_{ijk} | h_{lmn} \rangle \\
 \Big\}&amp;\end{split}\]</div>
 <p>where the labels were all symmetrized and only the LI components are kept. This explains why

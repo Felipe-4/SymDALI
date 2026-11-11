@@ -84,24 +84,23 @@
 <p><code class="docutils literal notranslate"><span class="pre">SymDALI</span></code> is a hybrid framework, using Wolfram Language and Python, to perform approximations of the
 gravitational wave (GW) likelihood through the Fisher matrix and its higher order extension: Derivative
 Approximation for LIkelihoods (<code class="docutils literal notranslate"><span class="pre">DALI</span></code>) <a class="footnote-reference brackets" href="#id7" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>, <a class="footnote-reference brackets" href="#id9" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>. It can calculate the Fisher matrix and <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors for any
-terrestrial network of GW detectors. However, there is built-in support for the LIGO-Virgo-KAGRA (LVK)
+terrestrial network of GW detectors. It has built-in support for the LIGO-Virgo-KAGRA (LVK)
 network, Einstein Telescope (ET) and Cosmic Explorer (CE) detectors.</p>
 <section id="wolfram-language">
 <h2>Wolfram Language<a class="headerlink" href="#wolfram-language" title="Link to this heading"></a></h2>
 <p>Most of the framework is implemented in Wolfram Language. Its functionalities involve the calculation
 of the signal-to-noise ratio (SNR) of arbitrary networks; the plus and cross polarizations
 of the GW signal; pattern functions; the Fisher matrix and the higher order <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors for arbitrary
-networks. The waveform derivatives are calculated with Wolfram Language’s symbolic
-differentiation, providing accurate numerical results, and compiled to the Wolfram Virtual Machine (WVM),
-for fast evaluation. The calculation of the Fisher matrix for the <code class="docutils literal notranslate"><span class="pre">IMRPhenomHM</span></code> waveform model takes less than a second on a Macbook Air M1.</p>
+networks. Waveform derivatives are calculated with Wolfram Language’s symbolic
+differentiation.</p>
 </section>
 <section id="python">
 <h2>Python<a class="headerlink" href="#python" title="Link to this heading"></a></h2>
 <p>The Python part of the framework contains sampling utilities to perform parameter estimation with the Fisher
 matrix and <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors. The sampling stage is always necessary when working
 with higher order <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors. Although the Fisher formalism allows for parameter estimation with matrix inversion,
-it has been shown that sampling the Fisher likelihood with exact priors produces better results
-<a class="footnote-reference brackets" href="#id11" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>, <a class="footnote-reference brackets" href="#id13" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a>, <a class="footnote-reference brackets" href="#id15" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a>, <a class="footnote-reference brackets" href="#id17" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a>, and therefore it is recommended.</p>
+it has been shown that sampling the Fisher likelihood with exact priors produces better results, see
+<a class="footnote-reference brackets" href="#id11" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>, <a class="footnote-reference brackets" href="#id13" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a>, <a class="footnote-reference brackets" href="#id15" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a>, and <a class="footnote-reference brackets" href="#id17" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a>; therefore it is recommended.</p>
 <div class="toctree-wrapper compound">
 <p class="caption" role="heading"><span class="caption-text">Contents</span></p>
 <ul>

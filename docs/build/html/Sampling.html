@@ -88,7 +88,7 @@
 <span id="sampling"></span><h1>Likelihood sampling tutorial<a class="headerlink" href="#likelihood-sampling-tutorial" title="Link to this heading"></a></h1>
 <p>In section <a class="reference internal" href="DALI_Tensors.html#dali-tensors"><span class="std std-ref">DALI tensors tutorial</span></a> we have discussed how to calculate the <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors and their Taylor form.
 In this section, assuming we have already performed such calculations we will discuss how
-to sample the <code class="docutils literal notranslate"><span class="pre">DALI</span></code> likelihood in the Python part of the framework.</p>
+to sample the <code class="docutils literal notranslate"><span class="pre">DALI</span></code> likelihood in Python.</p>
 <section id="taylor-deltaps-function">
 <h2><code class="docutils literal notranslate"><span class="pre">Taylor_DeltaPs</span></code> Function<a class="headerlink" href="#taylor-deltaps-function" title="Link to this heading"></a></h2>
 <p>The <code class="docutils literal notranslate"><span class="pre">DALI</span></code> likelihood depends on the <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors and their contraction
@@ -163,7 +163,7 @@ same order of the variable derivatives calculated in <a class="reference interna
 <div class="math notranslate nohighlight">
 \[p = \left(\text{dec}, \text{phi}, \text{psi}, \text{Mc}, \text{q}, \text{s1z}, \text{s2z}, \text{iota}, \text{dL}, \text{tc}, \text{phiRef} \right)\]</div>
 <p>The function <code class="docutils literal notranslate"><span class="pre">DALI_L(p)</span></code> already implements the <code class="docutils literal notranslate"><span class="pre">DALI</span></code> likelihood and can be used to
-perform the sampling, which can be done with any algorithm. In practice we advise the use
+perform sampling, which can be done with any algorithm. In practice we advise the use
 of <code class="docutils literal notranslate"><span class="pre">emcee</span></code> because it is lightweight. In the following we describe our way of using it.</p>
 </section>
 <section id="id1">
@@ -307,7 +307,7 @@ and to take the variable <span class="math notranslate nohighlight">\(y\)</span>
 <p>As shown in Figure 5 in <a class="reference external" href="https://arxiv.org/abs/2609.38399">2609.38399</a> this example
 has good agreement with the result of the exact likelihood, which takes around 69 hours
 to run.</p>
-<p><a class="reference external" href="https://github.com/Felipe-4/SymDALI/tree/main/Demo/Terminal_workflow">Here</a>,
+<p><a class="reference external" href="https://github.com/Felipe-4/SymDALI/tree/main/WolframLanguage/Demo/Terminal_workflow">Here</a>,
 we have a Wolfram Language, Python and Bash scripts that
 demonstrate the complete workflow, from the <code class="docutils literal notranslate"><span class="pre">DALI</span></code> tensors to the final plot with a
 single terminal command. On a Macbook Air M1 with 8 Gb of RAM this example takes 12.3 minutes to run.</p>

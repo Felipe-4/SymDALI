@@ -5,7 +5,7 @@ Likelihood sampling tutorial
 
 In section :ref:`dali_tensors` we have discussed how to calculate the ``DALI`` tensors and their Taylor form. 
 In this section, assuming we have already performed such calculations we will discuss how 
-to sample the ``DALI`` likelihood in the Python part of the framework.
+to sample the ``DALI`` likelihood in Python.
 
 ``Taylor_DeltaPs`` Function
 -----------------------
@@ -94,7 +94,7 @@ same order of the variable derivatives calculated in :ref:`dali_tensors` that is
 
 
 The function ``DALI_L(p)`` already implements the ``DALI`` likelihood and can be used to
-perform the sampling, which can be done with any algorithm. In practice we advise the use 
+perform sampling, which can be done with any algorithm. In practice we advise the use 
 of ``emcee`` because it is lightweight. In the following we describe our way of using it.
 
 Sampling
@@ -258,7 +258,7 @@ As shown in Figure 5 in `2609.38399 <https://arxiv.org/abs/2609.38399>`_ this ex
 has good agreement with the result of the exact likelihood, which takes around 69 hours
 to run.
 
-`Here <https://github.com/Felipe-4/SymDALI/tree/main/Demo/Terminal_workflow>`_, 
+`Here <https://github.com/Felipe-4/SymDALI/tree/main/WolframLanguage/Demo/Terminal_workflow>`_, 
 we have a Wolfram Language, Python and Bash scripts that 
 demonstrate the complete workflow, from the ``DALI`` tensors to the final plot with a 
 single terminal command. On a Macbook Air M1 with 8 Gb of RAM this example takes 12.3 minutes to run.

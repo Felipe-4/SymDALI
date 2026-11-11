@@ -80,7 +80,7 @@ We note that the structure of the output is a depth-2 list of vectors:
 
    Table[
         tensors[[i, j]] // Length,
-        {i, 1, 2},
+        {i, 1, 3},
         {j, 1, i}
     ]
     {{121}, {726, 4356}, {3146, 18876, 81796}}
@@ -123,7 +123,7 @@ Now, we observe that this quantity carries only the independent elements of all 
 
    Table[
         taylor[[i]] // Length,
-        {i, 1, 3}
+        {i, 1, 5}
     ]
     {66, 286, 1001, 3003, 8008}
 
@@ -132,9 +132,10 @@ In fact, the output ``taylor`` defined above is a representation of the followin
 .. math::
 
    \Big\{& \\
-        &\quad -\frac{1}{2} \{ \langle h_{i} | h_j  \rangle  \}, \\
-        &\quad - \left(\frac{1}{2 \, 2!^2} \langle h_{ij} | h_{kl} \rangle  + \frac{1}{3! 1!} \langle h_{ijk} | h_l \rangle \right) \\ 
-        &\quad -  \frac{1}{3! 2!} \langle h_{ijk} | h_{lm} \rangle  \\
+        &\quad -\frac{1}{2}  \langle h_{i} | h_j  \rangle, \\
+        &-\frac{1}{2! 1!} \langle h_{ij} | h_k \rangle, \\ 
+        &\quad - \left(\frac{1}{2 \, 2!^2} \langle h_{ij} | h_{kl} \rangle  + \frac{1}{3! 1!} \langle h_{ijk} | h_l \rangle \right), \\ 
+        &\quad -  \frac{1}{3! 2!} \langle h_{ijk} | h_{lm} \rangle,  \\
         &\quad - \frac{1}{2 \, 3!^2} \langle h_{ijk} | h_{lmn} \rangle \\ 
    \Big\}&
 
