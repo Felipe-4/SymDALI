@@ -5,3 +5,8 @@ An example application is show in this [Figure](https://github.com/Felipe-4/SymD
 The DALI order 2 result takes around ~ 15 minutes (using [```emcee```](https://arxiv.org/pdf/1202.3665)) to run, while the exact likelihood takes around 13 hours (using [```nessai```](https://arxiv.org/pdf/2102.11056)). We have released an arXiv manuscript on the use of DALI for TIGER parameters with ```IMRPhenomD```, see [2609.38399](https://arxiv.org/abs/2609.38399), we discuss the approximation quality and performance gains in detail. 
 
 At the moment this repository supports the calculation of DALI tensors to order 4 for ```IMRPhenomD``` and ```IMRPhenomHM```. The file ```UserGuide.wl``` in [Demo](https://github.com/Felipe-4/SymDALI/tree/main/Demo) has some examples on how to use part of the functionality of the code. Right now it is fully functional on MacOs Apple Silicon M1. I am currently testing the Windows and Linux functionality. A "Read the Docs" page is also under development.
+
+### Acknowledgements
+
+The development of this code is in part supported by *Fundação do Amparo à Pesquisa e Inovação do Espírito Santo* (FAPES, Brazil).
+
